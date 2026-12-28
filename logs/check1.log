@@ -1,0 +1,9 @@
+ok   inequality (2) in 30000 configurations
+ok   Lemma 2: smallest (1-|P|)/A_L = 0.9227, proved bound 0.0398
+ok   control: with the wrong left-out vector the quotient falls to -6.88e-17
+ok   Lemma 1: smallest F/(XY/36n) = 10.706
+ok   Lemma 1: smallest share of A_E >= A/8 = 0.552, proved 0.375
+ok   Lemma 3: smallest share of good signs 0.2500 (the proof gives a positive absolute constant)
+ok   n P(|s| <= 1+delta)/sqrt(delta) >= 0.988 in all samples (n, type, delta = (5, 0, 0.1))
+ok   control: for the even length n = 2 the probability at radius 1.4 is 0
+check1: all tests passed
